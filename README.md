@@ -12,4 +12,4 @@ It’s a simple console bot that can:
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/elisabeth-wagner/elisabeth-wagner.git
+   git clone https://github.com/elisabeth-wagner/First-Chat-Bot-with-Java.git
